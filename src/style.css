@@ -17,3 +17,51 @@ img {
 }
 
 /* Add your styles below */
+header {
+background-color: rgb(rgb(0, 0, 0), rgb(0, 0, 0), rgb(0, 0, 0))
+}
+
+header > img {
+width: 100px
+}
+
+body {
+  background-color: black;
+  color: white
+}
+
+header {
+ padding: 10px;
+ display:flex;
+ flex-direction: row;
+ justify-content: space-between;
+}
+
+.headerlinks {
+display: flex;
+flex-direction: row;
+gap: 15px;
+}
+
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.headerlinks a:hover {
+  text-align: underline;
+}
+
+@media (min-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Styles for screens 768px and wider */
+@media (min-width: 900px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
